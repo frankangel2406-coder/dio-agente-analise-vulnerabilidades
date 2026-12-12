@@ -1,0 +1,31 @@
+## Etapa 3 — Correção do SQL Injection e validação
+
+Após identificar a vulnerabilidade de SQL Injection na etapa anterior, foi realizada uma alteração no arquivo `app.py` para corrigir a falha.
+
+O problema estava na construção da consulta SQL, que utilizava diretamente os dados fornecidos pelo usuário. Para resolver isso, a consulta foi modificada para utilizar **parâmetros (`?`)**, separando os dados da instrução SQL.
+
+Essa técnica impede que entradas manipuladas sejam interpretadas como comandos SQL, reduzindo o risco de alterações indevidas na consulta.
+
+### Testes após a correção
+
+Depois da alteração, o código foi executado novamente para verificar se a autenticação continuava funcionando e se a tentativa de SQL Injection havia sido bloqueada.
+
+Resultados obtidos:
+
+```text
+Login correto: True
+Login com senha incorreta: False
+Teste de SQL Injection: False
+```
+
+### Análise dos resultados
+
+- **Login correto:** o sistema permitiu o acesso com as credenciais válidas.
+- **Senha incorreta:** o sistema recusou o acesso.
+- **SQL Injection:** a entrada manipulada não conseguiu contornar a autenticação.
+
+### Conclusão
+
+Os testes demonstraram que a consulta parametrizada corrigiu a vulnerabilidade identificada no cenário de laboratório. Além de compreender como o SQL Injection acontece, foi possível aplicar uma medida de prevenção e validar seu funcionamento por meio de novos testes.
+
+**Resultado:** vulnerabilidade mitigada no cenário testado, com autenticação funcionando corretamente.
