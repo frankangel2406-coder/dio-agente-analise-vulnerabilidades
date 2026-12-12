@@ -1,0 +1,31 @@
+## Etapa 3 — Correção de SQL Injection e validação
+
+Após identificar a vulnerabilidade de SQL Injection no arquivo `app.py`, modifiquei a consulta SQL para utilizar parâmetros (`?`), impedindo que os dados inseridos pelo usuário fossem interpretados como comandos SQL.
+
+Realizei novos testes para verificar o funcionamento da autenticação.
+
+**Resultados obtidos:**
+- Login correto: `True`
+- Login com senha incorreta: `False`
+- Teste de SQL Injection: `False`
+
+Os resultados demonstraram que a autenticação continuou funcionando e que a tentativa de exploração testada foi bloqueada.
+
+## Etapa 4 — Especialização do agente e criação de conhecimento
+
+Iniciei a especialização do DIO Agent para atuar como mentor de cibersegurança, com foco em análise de vulnerabilidades.
+
+Foram realizadas as seguintes alterações:
+
+- Criação do arquivo `agent/knowledge/security-basics.md`, com conceitos de vulnerabilidade, ameaça, risco, Tríade CIA e boas práticas de segurança.
+- Atualização de `agent/persona.md`, acrescentando a especialização em cibersegurança, análise de riscos e prevenção de vulnerabilidades.
+- Criação do arquivo `skills/vulnerability-analysis.md`, com orientações para identificar vulnerabilidades, avaliar riscos, recomendar correções e validar soluções.
+
+**Pendência:** a referência da nova skill na tabela de Skills do `AGENTS.md` não foi concluída. Também não foi possível criar a skill no formato convencional `SKILL.md` dentro de uma pasta própria. Foi adotado um arquivo Markdown diretamente na pasta `skills` como alternativa.
+
+## Etapas não concluídas
+
+As seguintes atividades ainda precisam ser realizadas:
+
+- Finalizar a integração da nova skill no `AGENTS.md`.
+- Testar o comportamento do agente com a especial
