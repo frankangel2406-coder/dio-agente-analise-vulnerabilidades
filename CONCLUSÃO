@@ -1,0 +1,13 @@
+## Conclusão e aprendizados
+
+Concluir este projeto foi uma experiência importante para entender, na prática, como um agente de Inteligência Artificial pode ser especializado por meio de instruções, arquivos de conhecimento e prompts, sem a necessidade de treinar um novo modelo.
+
+Ao longo do desenvolvimento, trabalhei na especialização do DIO Agent em Cibersegurança Defensiva e Análise de Vulnerabilidades, desde a criação da skill e do arquivo de conhecimento até os ajustes na persona e no AGENTS.md.
+
+Um dos principais aprendizados foi compreender que uma boa análise de segurança não consiste apenas em identificar uma falha, mas também em entender o contexto, avaliar riscos, verificar autorizações e orientar possíveis correções. Isso ficou evidente nos testes de SQL Injection e, principalmente, no cenário do servidor Ubuntu, em que o agente fez perguntas antes de sugerir qualquer procedimento.
+
+Também desenvolvi mais familiaridade com consultas parametrizadas, avaliação de vulnerabilidades, tríade CIA, MITRE ATT&CK e utilização de prompts para orientar o comportamento de agentes.
+
+Além dos conhecimentos técnicos, aprendi a importância da organização, da documentação e da validação dos resultados durante o desenvolvimento de um projeto.
+
+Finalizo o desafio com uma visão mais ampla sobre a aplicação da Inteligência Artificial na segurança da informação e com novos conhecimentos que pretendo levar para meus próximos estudos e projetos na área de Cibersegurança.
