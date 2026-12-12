@@ -1,0 +1,17 @@
+## Etapa 5 — Ajustes na persona e no AGENTS.md
+
+Nesta etapa, foram realizados ajustes no arquivo `agent/persona.md`, localizado na pasta `agent`, e no arquivo `AGENTS.md`, localizado na raiz do projeto.
+
+O objetivo foi direcionar o comportamento do DIO Agent para a especialização em Cibersegurança Defensiva e Análise de Vulnerabilidades, mantendo sua função original de mentor educacional.
+
+A persona recebeu orientações sobre identificação de vulnerabilidades, avaliação de riscos, prevenção, correção de falhas e boas práticas de segurança. Também foram reforçadas características como clareza, didática e responsabilidade.
+
+O `AGENTS.md` foi atualizado com instruções para orientar o agente nessa especialização.
+
+**Uso de prompts:** foi utilizado um prompt para orientar os ajustes, definindo o papel do agente, seus objetivos, sua forma de responder e os limites de atuação. A ferramenta Antigravity foi utilizada para auxiliar na edição dos arquivos.
+
+## Etapa 6 — Testes do agente e documentação no README.md
+
+Nesta etapa, foram realizados testes utilizando o Google Antigravity, com o objetivo de verificar se o agente reconhecia as instruções, os conhecimentos e a especialização adicionada ao projeto.
+
+Primeiramente, foi utilizado um prompt solicitando a leitura do `AGENTS.md`, da persona, dos arquivos de conhecimento e da skill criada.
