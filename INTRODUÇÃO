@@ -1,0 +1,41 @@
+# Projeto: Especialização do DIO Agent em Análise de Vulnerabilidades
+
+## Introdução
+
+Este projeto tem como objetivo especializar o DIO Agent para atuar como um mentor de cibersegurança, com foco na identificação, análise e correção de vulnerabilidades. A proposta é desenvolver um agente capaz de compreender o contexto de um problema, avaliar seus riscos e orientar o usuário na aplicação de medidas corretivas.
+
+A especialização será feita por meio de arquivos de instruções, conhecimentos e configurações, sem treinamento de um novo modelo de inteligência artificial.
+
+## Etapa 1 — Preparação do ambiente
+
+Inicialmente, foi realizado o download do repositório oficial do DIO Agent pelo GitHub. Em seguida, o projeto foi extraído e aberto no Visual Studio Code, permitindo o acesso à sua estrutura de pastas e arquivos.
+
+O ambiente foi organizado para possibilitar a criação dos códigos de teste e, posteriormente, a implementação da nova especialização do agente.
+
+**Resultado:** repositório baixado e aberto corretamente no VS Code.
+
+## Etapa 2 — Criação e teste do código vulnerável
+
+Para demonstrar uma vulnerabilidade de SQL Injection, foi criado o arquivo `app.py`, contendo uma função de login que utiliza SQLite para consultar um banco de dados local.
+
+Inicialmente, a consulta SQL foi construída por meio da concatenação direta dos dados fornecidos pelo usuário, sem a utilização de consultas parametrizadas.
+
+Foi criado um banco de dados de teste com um usuário fictício, permitindo realizar duas verificações:
+
+- **Login com senha incorreta:** o sistema retornou `False`, recusando o acesso.
+- **Teste de SQL Injection:** o sistema retornou `True`, demonstrando que uma entrada manipulada conseguiu contornar a verificação de credenciais.
+
+### Resultado dos testes
+
+```text
+Login com senha incorreta: False
+Teste de SQL Injection: True
+```
+
+O resultado confirmou a existência de uma vulnerabilidade no código, pois foi possível obter acesso sem informar a senha correta.
+
+Essa etapa permitiu compreender como a construção insegura de consultas SQL pode comprometer um sistema de autenticação e reforçou a importância de validar e tratar corretamente os dados recebidos.
+
+## Conclusão parcial
+
+As duas primeiras etapas permitiram preparar o ambiente de desenvolvimento e identificar, na prática, uma vulnerabilidade de SQL Injection em um sistema de login de laboratório. Com a falha identificada e documentada, o próximo passo será corrigir o código utilizando consultas parametrizadas e realizar novos testes para verificar se a vulnerabilidade foi mitigada.
