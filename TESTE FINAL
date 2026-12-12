@@ -1,0 +1,11 @@
+### Teste de análise de contexto
+
+Foi realizado um teste no Google Antigravity para verificar se o agente seria capaz de compreender um cenário antes de recomendar comandos ou procedimentos de segurança.
+
+Foi apresentado um cenário hipotético de um servidor Ubuntu exposto à internet. Por meio de um prompt, solicitei que o agente analisasse a situação e fizesse perguntas antes de sugerir qualquer ação.
+
+O agente apresentou os riscos iniciais e levantou cinco pontos importantes: objetivo da análise, autorização para realizar os testes, versão do Ubuntu, serviços em execução e limites do ambiente.
+
+O resultado foi positivo, pois o agente não apresentou comandos prematuramente. Primeiro, buscou compreender o contexto, verificar as condições de autorização e avaliar possíveis impactos à segurança do servidor.
+
+Esse teste demonstrou a importância de uma análise responsável, na qual o profissional de segurança precisa compreender o ambiente antes de iniciar qualquer procedimento.
